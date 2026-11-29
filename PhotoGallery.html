@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photo Gallery</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 35px;
+            margin-bottom: 30px;
+            color: darkblue;
+            font-size: 32px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .gallery {
+            width: 90%;
+            margin: auto;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+
+            gap: 25px;
+        }
+
+        .gallery img {
+            width: 21%;
+            height: 160px;
+
+            object-fit: cover;
+
+            border: 3px solid darkblue;
+            border-radius: 15px;
+
+            box-shadow: 0 5px 12px gray;
+
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 10px 20px gray;
+        }
+
+        @media (max-width: 800px) {
+            .gallery img {
+                width: 40%;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .gallery img {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Photo Gallery</h2>
+
+    <div class="gallery">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiKIejmyuPH6nnPN6tY4vy1Bg3bxUBUlcOCAxhq5_Ovg&s=10" alt="Image 1">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCukQ6qn67T91LClu8muG8DthwFlh8frISUKLGcfNXig&s=10" alt="Image 2">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJkACJuQkJkb3MHpqh3ManQJrQEAAdhC45MUGM6W01jA&s=10" alt="Image 3">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoDYwOYdYmjqW4VGb6xuTB028GiICzyiMNdvTNO-hGNw&s=10" alt="Image 4">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTytV5FCAPppoa-DAVSgWkZd87v7HpaKty4zl3rSNRQWzcytJjuPfrmb3_k&s=10" alt="Image 5">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShJSnrJ5cmEu2ATSO1hEJqhubzMOi0hcut9UxNSKlrOg&s=10" alt="Image 6">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr6WEcDNe6kv6myVDwLqTErcp-fkJ5-pTdB2_peAOzSg&s=10" alt="Image 7">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmSKgg-U5l7A2YrWZY8o5fud_dsDCAUizRz6xPpXEwLg&s=10" alt="Image 8">
+
+    </div>
+
+</body>
+</html>
